@@ -1,3 +1,2 @@
-```Route::get('blade', function () {```
-    ```return view('child');```
-```});```
+#说明description
+namespace App\Http\Controllers;
